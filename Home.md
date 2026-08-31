@@ -56,7 +56,7 @@ Final Project
 
 ## Navigasi
 
-- [Materi 1: Project Preparation](Project-1-Project-Preparation)
+- [Materi 1: Project Preparation](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2026/wiki/Materi-1:-Project-Preparation)
 - [Materi 2: Frontend Development](Materi-2-Frontend-Development)
 - [Materi 3: Backend Development](Materi-3-Backend-Development)
 - [Final Project](Final-Project)
