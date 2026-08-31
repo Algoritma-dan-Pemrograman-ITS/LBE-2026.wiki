@@ -513,13 +513,6 @@ lbe-alpro/
 - [ ] `.env`, `node_modules/`, dan hasil build tidak masuk ke repository
 - [ ] Repository lokal terhubung ke GitHub dan berhasil di-push
 
-### Akan Dilakukan pada Materi Berikutnya
-
-- [ ] Membuat dan menjalankan kode backend
-- [ ] Mengonfigurasi Swagger
-- [ ] Menguji endpoint melalui Bruno atau Postman
-- [ ] Menghubungkan frontend dengan backend
-
 ---
 
 [Kembali ke Home](Home)
