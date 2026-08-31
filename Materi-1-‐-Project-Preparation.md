@@ -397,7 +397,7 @@ DB_NAME=project_db
 
 Buka `.env`, tempel isi yang sama, lalu isi `DB_PASSWORD` dengan password PostgreSQL pribadi yang dibuat saat instalasi atau melalui perintah `\password postgres`. Jangan menuliskan password tersebut di `.env.example`.
 
-File `.env` tidak boleh di-commit. Go juga tidak membaca file `.env` secara otomatis; mekanisme pembacaannya akan dikonfigurasi pada materi backend.
+File `.env` tidak boleh di-commit. Go juga tidak membaca file `.env` secara otomatis, mekanisme pembacaannya akan dikonfigurasi pada materi backend.
 
 #### `README.md`
 
