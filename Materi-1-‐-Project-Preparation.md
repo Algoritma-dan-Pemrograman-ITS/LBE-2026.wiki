@@ -1,4 +1,4 @@
-# Materi 1: Project Preparation
+# Materi 1 - Project Preparation
 
 Materi ini memandu persiapan awal project full-stack, mulai dari instalasi tools hingga penyimpanan project di GitHub.
 
