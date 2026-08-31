@@ -56,5 +56,5 @@ Final Project
 
 ## Navigasi
 
-- [Materi 1 - Project Preparation](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2026/wiki/Materi-1:-Project-Preparation)
+- [Materi 1 - Project Preparation](Materi 1 - Project Preparation)
 - [Final Project](Final-Project)
