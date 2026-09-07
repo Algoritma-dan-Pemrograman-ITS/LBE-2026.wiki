@@ -1104,4 +1104,4 @@ Jika status favorit hilang setelah refresh, periksa penggunaan `localStorage.set
 
 ---
 
-[Kembali ke Home](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2026/)
+[Kembali ke Home](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2026/wiki)
