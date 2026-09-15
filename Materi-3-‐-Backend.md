@@ -1703,7 +1703,7 @@ mencukupi.
 > terpisah, branch **project-backend**. Clone dulu kalau belum:
 >
 > ```bash
-> git clone https://github.com/FrenaldyH/taking-course-simulation.git
+> git clone https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2026.git
 > git switch project-backend
 > cp .env.example .env      # isi password PostgreSQL kamu
 > go mod download
@@ -1889,7 +1889,7 @@ import (
 	ginSwagger "github.com/swaggo/gin-swagger"
 
 	// Blank import: mendaftarkan hasil generate supaya bisa dibaca Swagger UI
-	_ "github.com/FrenaldyH/taking-course-simulation/api-docs"
+	_ "krs-api/api-docs"
 )
 
 func RegisterRoutes(router *gin.Engine) {
@@ -1976,7 +1976,7 @@ belajar satu hal pada satu waktu, tapi bukan begitu cara proyek nyata ditulis.
 Bab ini membedah proyek yang sudah jadi: **API pengisian KRS**.
 
 > Kodenya ada di repo
-> [taking-course-simulation](https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2026/tree/project-backend).
+> https://github.com/Algoritma-dan-Pemrograman-ITS/LBE-2026/tree/project-backend.
 > Buka di VS Code sambil membaca bab ini, penjelasannya menunjuk berkas
 > demi berkas. Kalau belum di-clone, langkahnya ada di
 > [Bab 07](#bab-07-swagger).
